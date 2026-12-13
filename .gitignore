@@ -1,0 +1,4 @@
+node_modules/
+*.tmp
+snapshots/
+.DS_Store

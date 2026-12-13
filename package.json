@@ -1,0 +1,36 @@
+{
+  "name": "agent-control-center",
+  "version": "0.1.0",
+  "description": "See your Claude Code and Codex sessions and rate limits across all your machines. Local-first, read-only, zero dependencies.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stronnectapp-debug/agent-control-center.git"
+  },
+  "homepage": "https://github.com/stronnectapp-debug/agent-control-center#readme",
+  "bugs": {
+    "url": "https://github.com/stronnectapp-debug/agent-control-center/issues"
+  },
+  "type": "module",
+  "bin": {
+    "acc": "src/cli.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "node src/cli.js serve"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "codex",
+    "claude-code",
+    "ai-agents",
+    "rate-limits",
+    "dashboard",
+    "developer-tools"
+  ],
+  "license": "MIT"
+}
